@@ -93,6 +93,7 @@ footer{background:var(--ink);color:var(--white);padding:0 var(--pad) 6.5rem;text
 footer .stripe{margin:0 calc(-1 * var(--pad)) 2.5rem}
 footer p{margin-inline:auto}
 .fname{font-size:1.8rem}
+footer .credit{font-size:.7rem;color:#b9bfc3;margin-top:1.5rem}
 footer a{display:inline-block;padding:.5rem .75rem;font-weight:700}
 footer :focus-visible{outline-color:var(--yellow)}
 
@@ -125,3 +126,7 @@ footer :focus-visible{outline-color:var(--yellow)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:22rem){.mark span{display:none}}
+/* photos come from small originals, so keep them modest to stay sharp */
+.truck img{max-width:24rem}
+.drive img{max-width:34rem;margin-inline:auto}
+.notfound{min-height:100vh;display:grid;place-content:center;justify-items:center;gap:1rem;padding:2rem;text-align:center}
