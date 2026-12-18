@@ -1,5 +1,5 @@
 @font-face{font-family:Lilita;src:url(assets/lilita.woff2) format("woff2");font-display:swap}
-@font-face{font-family:Credit;src:url(assets/credit.woff2) format("woff2");font-weight:800;font-display:swap}
+@font-face{font-family:Credit;src:url(assets/credit.woff2) format("woff2");font-weight:800;font-style:italic;font-display:swap}
 @font-face{font-family:Karla;src:url(assets/karla-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Karla;src:url(assets/karla-700.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{--ink:#141414;--white:#fff;--alu:#e9ecee;--red:#a50f1a;--yellow:#ffd200;--pad:clamp(1.25rem,5vw,4.5rem)}
@@ -94,7 +94,7 @@ footer{background:var(--ink);color:var(--white);padding:0 var(--pad) 6.5rem;text
 footer .stripe{margin:0 calc(-1 * var(--pad)) 2.5rem}
 footer p{margin-inline:auto}
 .fname{font-size:1.8rem}
-footer .credit{font:800 .8rem/1.4 Credit,Karla,sans-serif;color:#b9bfc3;margin-top:1.5rem}
+footer .credit{font:italic 800 .95rem/1.4 Credit,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#e9ecee;text-shadow:1px 1px 0 var(--red),2px 2px 0 var(--red);margin-top:1.5rem}
 footer .credit a{padding:.5rem 0;font-weight:inherit;text-decoration:underline}
 footer a{display:inline-block;padding:.5rem .75rem;font-weight:700}
 footer :focus-visible{outline-color:var(--yellow)}
@@ -132,3 +132,7 @@ footer :focus-visible{outline-color:var(--yellow)}
 .truck img{max-width:24rem}
 .drive img{max-width:34rem;margin-inline:auto}
 .notfound{min-height:100vh;display:grid;place-content:center;justify-items:center;gap:1rem;padding:2rem;text-align:center}
+
+footer .credit a{color:inherit;transition:none}
+footer .credit a:hover,footer .credit a:focus-visible{color:var(--yellow)}
+@media(prefers-reduced-motion:no-preference){footer .credit a{transition:color .2s}}
