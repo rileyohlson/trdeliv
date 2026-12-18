@@ -96,6 +96,9 @@ footer p{margin-inline:auto}
 .fname{font-size:1.8rem}
 footer .credit{font:800 .8rem/1.4 Credit,Karla,sans-serif;color:#b9bfc3;margin-top:1.5rem}
 footer .credit a{padding:.5rem 0;font-weight:inherit;text-decoration:underline}
+footer .credit a{text-decoration-thickness:1px;text-underline-offset:.25em}
+footer .credit a:hover,footer .credit a:focus-visible{color:var(--yellow);text-decoration-thickness:2px;text-underline-offset:.35em;transform:translateY(-2px)}
+@media(prefers-reduced-motion:no-preference){footer .credit a{transition:color .2s,transform .2s,text-underline-offset .2s,text-decoration-thickness .2s}}
 footer a{display:inline-block;padding:.5rem .75rem;font-weight:700}
 footer :focus-visible{outline-color:var(--yellow)}
 
