@@ -94,7 +94,7 @@ footer{background:var(--ink);color:var(--white);padding:0 var(--pad) 6.5rem;text
 footer .stripe{margin:0 calc(-1 * var(--pad)) 2.5rem}
 footer p{margin-inline:auto}
 .fname{font-size:1.8rem}
-footer .credit{font:italic 800 .95rem/1.4 Credit,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.02em;color:#e9ecee;text-shadow:1px 1px 0 var(--red),2px 2px 0 var(--red);margin-top:1.5rem}
+footer .credit{font:italic 800 .8rem/1.4 Credit,"Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.04em;color:#9aa1a6;margin-top:1.5rem}
 footer .credit a{padding:.5rem 0;font-weight:inherit;text-decoration:underline}
 footer a{display:inline-block;padding:.5rem .75rem;font-weight:700}
 footer :focus-visible{outline-color:var(--yellow)}
