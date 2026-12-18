@@ -42,3 +42,16 @@ document.getElementById('copy').addEventListener('click', async () => {
     status.textContent = 'Message selected. Copy it, then text it to 0475 637 013.';
   }
 });
+
+// If no email app opens, show the address and copy it instead
+const mailLink = document.getElementById('creditMail');
+const mailNote = document.getElementById('mailNote');
+mailLink.addEventListener('click', () => {
+  const address = 'rileyjohlson@gmail.com';
+  setTimeout(async () => {
+    if (document.hidden) return;
+    let copied = false;
+    try { await navigator.clipboard.writeText(address); copied = true; } catch { /* clipboard blocked */ }
+    mailNote.textContent = copied ? `No email app opened. Address copied: ${address}` : `No email app opened. Email: ${address}`;
+  }, 1500);
+});

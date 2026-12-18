@@ -136,3 +136,5 @@ footer :focus-visible{outline-color:var(--yellow)}
 footer .credit a{color:inherit;transition:none}
 footer .credit a:hover,footer .credit a:focus-visible{color:var(--yellow)}
 @media(prefers-reduced-motion:no-preference){footer .credit a{transition:color .2s}}
+footer .mailnote{font-size:.8rem;color:#b9bfc3;margin-top:.25rem}
+footer .mailnote:empty{display:none}
